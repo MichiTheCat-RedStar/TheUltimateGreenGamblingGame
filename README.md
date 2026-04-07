@@ -1,2 +1,4 @@
-# TheUltimateGreenGamblingGame
-Ультимативная азартная игра на питоне, завязанная на random | Ultimate python gambling game based on random
+ALPHA VERSION OF GAME
+АЛЬФА ВЕРСИЯ ИГРЫ
+
+TODO так скащзать...
